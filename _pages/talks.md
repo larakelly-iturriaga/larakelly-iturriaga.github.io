@@ -23,6 +23,7 @@ author_profile: true
 
 | Authors  | Title  | Event | Date |
 | ------------- | ------------- | ------------- | ------------- |
+| **Lara Kelly-Iturriaga**  | How do languages interact in the multilingual mind? The role of language similarity | [Edinburgh University Linguistics Society (LingSoc)](https://eulingsoc.eusa.ed.ac.uk/)  | 21 October 2026  |
 | **Lara Kelly-Iturriaga**  | Language distance effects on bilingual lexical processing: broadening the picture | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/programme/), The University of Edinburgh  | 31 March 2026  |
 | **Lara Kelly-Iturriaga**  | Does language distance affect bilingual lexical processing?  | [Simone Sulpizio](http://www.bilgroup.it/en/simone-sulpizio-2/)'s lab, The University of Milano-Bicocca  | 27 February 2026  |
 | **Lara Kelly-Iturriaga**  | The effect of language distance on bilingual lexical processing  | [Bilingualism and Developmental Linguistics Research Group](https://ppls.ed.ac.uk/linguistics-and-english-language/research/talks-and-reading-groups/bilingualism), The University of Edinburgh  | 26 February 2026  |
