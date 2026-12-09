@@ -6,4 +6,4 @@ author_profile: true
 redirect_from:
   - /resume
 ---
-Here's an updated version of [my CV](https://larakelly-iturriaga.github.io/CV071026LKI.pdf). Last updated 07/10/26.
+Here's an updated version of [my CV](https://larakelly-iturriaga.github.io/CV091226LKI.pdf). Last updated 09/12/26.
