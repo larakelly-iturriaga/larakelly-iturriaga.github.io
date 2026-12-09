@@ -23,7 +23,7 @@ author_profile: true
 
 | Authors  | Title  | Event | Date |
 | ------------- | ------------- | ------------- | ------------- |
-| **Lara Kelly-Iturriaga**  | Cognate effects during picture naming: The role of language distance | [Center for Language, Brain & Learning (C-LaBL) Lunch Seminar, The Arctic University of Norway (UiT)](https://uit.no/research/clabl#seminar_buttoncont2)  | 10 December 2026  |
+| **Lara Kelly-Iturriaga**  | Cognate effects during picture naming: The role of language distance | [Center for Language, Brain & Learning (C-LaBL) Lunch Seminar](https://uit.no/research/clabl#seminar_buttoncont2), The Arctic University of Norway (UiT)  | 10 December 2026  |
 | **Lara Kelly-Iturriaga**  | Cognate effects during picture naming: The role of language distance | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/programme/)  | 1 December 2026  |
 | **Lara Kelly-Iturriaga**  | How do languages interact in the multilingual mind? The role of language similarity | [Edinburgh University Linguistics Society (LingSoc)](https://eulingsoc.eusa.ed.ac.uk/)  | 22 October 2026  |
 | **Lara Kelly-Iturriaga**  | Language distance effects on bilingual lexical processing: broadening the picture | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/programme/), The University of Edinburgh  | 31 March 2026  |
