@@ -34,6 +34,7 @@ author_profile: true
 | **Lara Kelly-Iturriaga** | The role of typology in the bilingual mental lexicon  | [Bilingualism and Developmental Linguistics Research Group](https://ppls.ed.ac.uk/linguistics-and-english-language/research/talks-and-reading-groups/bilingualism), The University of Edinburgh | 18 March 2024 |
 
 ## Public engagement
+
 | Authors  | Title  | Event | Date |
 | ------------- | ------------- | ------------- | ------------- |
 | **Lara Kelly-Iturriaga** | [Multilingualism: Social Headache or Cognitive Solution?](https://llc.ed.ac.uk/department-of-european-languages-and-cultures/multilingualism-basque-discussion) | International Day of the Basque Language, [Etxepare Euskal Institutua](https://www.etxepare.eus/en/euskara-day-2027) & The University of Edinburgh | 5 December 2026 |
