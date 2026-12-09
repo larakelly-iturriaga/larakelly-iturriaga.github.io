@@ -23,14 +23,19 @@ author_profile: true
 
 | Authors  | Title  | Event | Date |
 | ------------- | ------------- | ------------- | ------------- |
-| **Lara Kelly-Iturriaga**  | Cognate effects during picture naming: The role of language distance | [Center for Language, Brain & Learning (C-LaBL) Lunch Seminar](https://uit.no/research/clabl#seminar_buttoncont2), The Arctic University of Norway (UiT)  | 10 December 2026  |
-| **Lara Kelly-Iturriaga**  | Cognate effects during picture naming: The role of language distance | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/programme/)  | 1 December 2026  |
-| **Lara Kelly-Iturriaga**  | How do languages interact in the multilingual mind? The role of language similarity | [Edinburgh University Linguistics Society (LingSoc)](https://eulingsoc.eusa.ed.ac.uk/)  | 22 October 2026  |
-| **Lara Kelly-Iturriaga**  | Language distance effects on bilingual lexical processing: broadening the picture | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/programme/), The University of Edinburgh  | 31 March 2026  |
-| **Lara Kelly-Iturriaga**  | Does language distance affect bilingual lexical processing?  | [Simone Sulpizio](http://www.bilgroup.it/en/simone-sulpizio-2/)'s lab, The University of Milano-Bicocca  | 27 February 2026  |
-| **Lara Kelly-Iturriaga**  | The effect of language distance on bilingual lexical processing  | [Bilingualism and Developmental Linguistics Research Group](https://ppls.ed.ac.uk/linguistics-and-english-language/research/talks-and-reading-groups/bilingualism), The University of Edinburgh  | 26 February 2026  |
-| **Lara Kelly-Iturriaga**  | The role of language distance in bilingual lexical processing  | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/), The University of Edinburgh  | 18 June 2025  |
-| **Lara Kelly-Iturriaga**  | Linguistic Distance, Psychotypology and Bilingual Language Processing  | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/past-meetings/2023-24/), The University of Edinburgh  | 29 May 2024  |
-| **Lara Kelly-Iturriaga**  | The role of typology in the bilingual mental lexicon  | [Bilingualism and Developmental Linguistics Research Group](https://ppls.ed.ac.uk/linguistics-and-english-language/research/talks-and-reading-groups/bilingualism), The University of Edinburgh  | 18 March 2024  |
+| **Lara Kelly-Iturriaga** | Cognate effects during picture naming: The role of language distance | [Center for Language, Brain & Learning (C-LaBL) Lunch Seminar](https://uit.no/research/clabl#seminar_buttoncont2), The Arctic University of Norway (UiT)  | 10 December 2026 |
+| **Lara Kelly-Iturriaga** | Cognate effects during picture naming: The role of language distance | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/programme/)  | 1 December 2026 |
+| **Lara Kelly-Iturriaga** | How do languages interact in the multilingual mind? The role of language similarity | [Edinburgh University Linguistics Society (LingSoc)](https://eulingsoc.eusa.ed.ac.uk/) | 22 October 2026 |
+| **Lara Kelly-Iturriaga** | Language distance effects on bilingual lexical processing: broadening the picture | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/programme/), The University of Edinburgh | 31 March 2026 |
+| **Lara Kelly-Iturriaga** | Does language distance affect bilingual lexical processing?  | [Simone Sulpizio](http://www.bilgroup.it/en/simone-sulpizio-2/)'s lab, The University of Milano-Bicocca  | 27 February 2026 |
+| **Lara Kelly-Iturriaga** | The effect of language distance on bilingual lexical processing  | [Bilingualism and Developmental Linguistics Research Group](https://ppls.ed.ac.uk/linguistics-and-english-language/research/talks-and-reading-groups/bilingualism), The University of Edinburgh | 26 February 2026 |
+| **Lara Kelly-Iturriaga** | The role of language distance in bilingual lexical processing  | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/), The University of Edinburgh | 18 June 2025 |
+| **Lara Kelly-Iturriaga** | Linguistic Distance, Psychotypology and Bilingual Language Processing  | [Psycholinguistics Coffee](https://blogs.ed.ac.uk/psycholingcoffee/past-meetings/2023-24/), The University of Edinburgh | 29 May 2024 |
+| **Lara Kelly-Iturriaga** | The role of typology in the bilingual mental lexicon  | [Bilingualism and Developmental Linguistics Research Group](https://ppls.ed.ac.uk/linguistics-and-english-language/research/talks-and-reading-groups/bilingualism), The University of Edinburgh | 18 March 2024 |
+
+## Public engagement
+| Authors  | Title  | Event | Date |
+| ------------- | ------------- | ------------- | ------------- |
+| **Lara Kelly-Iturriaga** | [Multilingualism: Social Headache or Cognitive Solution?](https://llc.ed.ac.uk/department-of-european-languages-and-cultures/multilingualism-basque-discussion) | International Day of the Basque Language, [Etxepare Euskal Institutua](https://www.etxepare.eus/en/euskara-day-2027) & The University of Edinburgh | 5 December 2026 |
 
 *indicates presenting author(s).
